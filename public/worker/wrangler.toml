@@ -1,0 +1,25 @@
+name = "akash-cyber-cafe"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "../public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[r2_buckets]]
+binding = "DOCS"
+bucket_name = "akash-cyber-cafe-private-docs"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "akash-cyber-cafe"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+OWNER_EMAIL = "akashcyber004@gmail.com"
+RETENTION_DAYS = "30"
+MAX_UPLOAD_BYTES = "10485760"
+
+[triggers]
+crons = ["0 3 * * *"]
